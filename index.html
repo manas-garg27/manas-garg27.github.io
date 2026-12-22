@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manas Garg · Product portfolio</title>
+<meta name="description" content="Product person who ships. Payments, growth and 0-to-1 work, teardowns and side builds.">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff4e0;--ink:#121212;--card:#fffdf8;--lime:#c6f432;--pink:#ff6fb0;--blue:#4f6bff;--orange:#ff8a3d;--lilac:#c3a8ff;--sky:#8fe3ff;--sh:6px 6px 0 var(--ink)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg) radial-gradient(#12121218 1.2px,transparent 1.2px) 0 0/22px 22px;color:var(--ink);font:500 16px/1.55 "Space Grotesk",system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.big{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.02em}
+a{color:inherit}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+nav{position:sticky;top:12px;z-index:9;margin:12px auto 0;max-width:1080px;width:calc(100% - 24px);display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--card);border:2.5px solid var(--ink);border-radius:99px;box-shadow:4px 4px 0 var(--ink);padding:8px 10px 8px 20px}
+nav b{font-family:"Bricolage Grotesque";font-size:20px;white-space:nowrap}
+nav div{display:flex;gap:4px;align-items:center;overflow-x:auto}
+nav a{text-decoration:none;padding:7px 13px;border-radius:99px;font-weight:700;font-size:14px;white-space:nowrap}
+nav a:hover{background:var(--lime)}
+nav a.cta{background:var(--ink);color:var(--bg)}
+section{padding:72px 0 0}
+h2{font-size:clamp(32px,6vw,58px);margin-bottom:8px}
+.sub{max-width:620px;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+.box{background:var(--card);border:2.5px solid var(--ink);border-radius:22px;box-shadow:var(--sh);padding:24px;min-width:0}
+.lime{background:var(--lime)}.pink{background:var(--pink)}.blue{background:var(--blue);color:#fff}.orange{background:var(--orange)}.lilac{background:var(--lilac)}.sky{background:var(--sky)}.ink{background:var(--ink);color:var(--bg)}
+.s3{grid-column:span 3}.s4{grid-column:span 4}.s5{grid-column:span 5}.s6{grid-column:span 6}.s7{grid-column:span 7}.s8{grid-column:span 8}.s12{grid-column:span 12}
+.tag{display:inline-block;border:2px solid var(--ink);border-radius:99px;padding:3px 11px;font-size:12.5px;font-weight:700;background:var(--card);color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
+.btn{display:inline-block;border:2.5px solid var(--ink);border-radius:99px;padding:10px 18px;font-weight:700;text-decoration:none;background:var(--card);color:var(--ink);box-shadow:4px 4px 0 var(--ink);transition:.12s}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.lime{background:var(--lime)}
+.btn.mail{overflow-wrap:anywhere}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+/* hero */
+.hero{padding-top:44px}
+.hero h1{font-size:clamp(42px,6.6vw,82px);margin:18px 0}
+.mark{background:var(--lime);border:2.5px solid var(--ink);border-radius:14px;padding:0 .18em;display:inline-block;transform:rotate(-2deg)}
+.me{display:flex;flex-direction:column;justify-content:space-between;gap:18px;position:relative}
+.face{aspect-ratio:1;max-width:210px;width:100%;margin:auto;border:2.5px solid var(--ink);border-radius:50%;background:var(--pink);display:grid;place-items:center;overflow:hidden;position:relative;color:var(--ink)}
+.face span{font:800 72px "Bricolage Grotesque"}
+.face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sticker{position:absolute;top:-16px;right:-8px;transform:rotate(9deg);background:var(--lime);color:var(--ink);border:2.5px solid var(--ink);border-radius:12px;padding:6px 12px;font-weight:700;font-size:13px;box-shadow:3px 3px 0 var(--ink)}
+.ticker{margin-top:56px;background:var(--ink);color:var(--bg);border-block:2.5px solid var(--ink);transform:rotate(-1.2deg) scale(1.02);overflow:hidden;white-space:nowrap;padding:12px 0}
+.ticker div{display:inline-block;animation:run 30s linear infinite;font:800 22px "Bricolage Grotesque"}
+.ticker i{color:var(--lime);font-style:normal;padding:0 18px}
+@keyframes run{to{transform:translateX(-50%)}}
+.stat .big{white-space:nowrap;font-size:clamp(28px,4vw,44px);display:block;margin-bottom:6px}
+.stat small{font-size:14px;display:block}
+/* work */
+.job h3{font-size:30px;margin:12px 0 4px}
+.job .when{font-size:13px;opacity:.75;margin-bottom:12px}
+.job ul{list-style:none;display:grid;gap:10px}
+.job li{padding-left:22px;position:relative}
+.job li::before{content:"✦";position:absolute;left:0}
+details{margin-top:16px;border-top:2px dashed currentColor;padding-top:12px}
+summary{cursor:pointer;font-weight:700}
+details p{margin-top:10px}
+.quote{display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.quote blockquote{font:600 22px/1.35 "Bricolage Grotesque",system-ui,sans-serif}
+.filters{margin-bottom:24px}
+.filters button{font:700 14px "Space Grotesk";border:2.5px solid var(--ink);background:var(--card);color:var(--ink);border-radius:99px;padding:8px 16px;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.proj{display:flex;flex-direction:column;gap:12px}
+.proj h3{font-size:27px}
+.proj .row{margin-top:auto;padding-top:6px}
+.cover{display:block;border:2.5px solid var(--ink);border-radius:14px;overflow:hidden;aspect-ratio:16/9;background:#fff}
+.cover img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.cover:hover img{transform:scale(1.04)}
+[hidden]{display:none!important}
+.step b{font:800 44px "Bricolage Grotesque";display:block}
+.cloud{display:flex;flex-wrap:wrap;gap:10px}
+.cloud span{border:2.5px solid var(--ink);border-radius:12px;padding:7px 13px;font-weight:700;background:var(--card);color:var(--ink);transform:rotate(-1.5deg)}
+.cloud span:nth-child(3n){background:var(--lime);transform:rotate(1.5deg)}
+.cloud span:nth-child(4n){background:var(--sky)}
+.edu{list-style:none;display:grid;gap:14px;margin-top:14px}
+footer{margin:80px 0 30px}
+footer h2{font-size:clamp(38px,8vw,88px)}
+@media(max-width:860px){.s3{grid-column:span 6}.s4,.s5,.s6,.s7,.s8{grid-column:span 12}nav b{font-size:17px}nav .opt{display:none}}
+@media(max-width:520px){.box{padding:18px}.grid{gap:16px}nav b{display:none}nav{padding-left:8px;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.ticker div{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <b>manas.garg</b>
+  <div>
+    <a href="#work">Work</a><a href="#builds">Builds</a><a class="opt" href="#how">How I think</a><a class="opt" href="#me">About</a><a class="cta" href="#hi">Say hi</a>
+  </div>
+</nav>
+
+<main class="wrap">
+<div class="grid hero">
+  <div class="box s8">
+    <span class="tag">🟢 Open to APM roles · class of '27</span>
+    <h1>I find the leak in the funnel, then <span class="mark">ship the fix.</span></h1>
+    <p class="sub">I'm Manas, a CS student at BITS Pilani who keeps ending up in product. Four internships so far, in payments, hair care, fintech and warehousing.</p>
+    <div class="row"><a class="btn lime" href="#work">See the receipts ↓</a><a class="btn" href="https://www.linkedin.com/in/manas-garg04/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn" href="mailto:f20230034@hyderabad.bits-pilani.ac.in">Email me</a></div>
+  </div>
+  <div class="box s4 blue me">
+    <span class="sticker">ships &gt; slides</span>
+    <div class="face"><img src="assets/me.jpg" alt="Manas Garg"></div>
+    <div class="tags"><span class="tag">💳 payments</span><span class="tag">📈 growth</span><span class="tag">🧪 0→1</span><span class="tag">📍 Gurugram</span></div>
+  </div>
+</div>
+</main>
+
+<div class="ticker" aria-hidden="true"><div id="tick">PAYMENTS<i>✦</i>A/B TESTS<i>✦</i>PRDs<i>✦</i>SQL<i>✦</i>TEARDOWNS<i>✦</i>PROTOTYPES<i>✦</i>USER TALKS<i>✦</i>GTM<i>✦</i></div></div>
+
+<main class="wrap">
+<section aria-label="Numbers">
+  <div class="grid">
+    <div class="box stat s3 lime"><span class="big">₹41L+</span><small>extra monthly GMV from a better international-payments onboarding · Cashfree</small></div>
+    <div class="box stat s3 pink"><span class="big">14→19%</span><small>website conversion after 50+ A/B experiments · Traya</small></div>
+    <div class="box stat s3 sky"><span class="big">7K+</span><small>downloads in the first 60 days after launch · Koshpal</small></div>
+    <div class="box stat s3 orange"><span class="big">27%</span><small>faster merchant activation · Cashfree</small></div>
+  </div>
+</section>
+
+<section id="work">
+  <h2>Where I've shipped 🚢</h2>
+  <p class="sub">Newest first.</p>
+  <div class="grid">
+    <article class="box job s12 lilac">
+      <span class="tag">Payments · B2B</span>
+      <h3>Cashfree Payments</h3>
+      <p class="when">Product Management Intern · Bengaluru · Jul to Dec 2026</p>
+      <ul>
+        <li><b>International onboarding:</b> built a feature that cut merchant activation time by 27% and added ₹41L+ in monthly GMV.</li>
+        <li><b>Non-3DS rules:</b> designed risk-based rules that auto-enable eligible merchants. Turnaround fell 33% and chargebacks stayed under 0.46%.</li>
+        <li><b>Monitoring:</b> built n8n workflows watching success rates and card fraud, with 23% less alert noise.</li>
+        <li><b>Cross-border launches:</b> drove Apple Pay and subscriptions on DCC with engineering and design.</li>
+      </ul>
+      <details><summary>The trade-off I care about here</summary><p>In cross-border payments, every extra check protects against fraud and also costs some genuine payments. Faster access only counts as a win if chargebacks hold, so I report the two numbers together.</p></details>
+    </article>
+    <article class="box job s6">
+      <span class="tag">Healthtech · D2C</span>
+      <h3>Traya</h3>
+      <p class="when">Product Management Intern · Mumbai · May to Jul 2026</p>
+      <ul>
+        <li>Led 50+ A/B experiments across acquisition funnels: conversion went from 14% to 19%.</li>
+        <li>Ran 26+ user feedback sessions and dug through engagement data to find friction.</li>
+        <li>Shipped with design and engineering, and automated CMS workflows.</li>
+        <li>Got letters of recommendation from the Product Director and the Brand Head. <a href="#words">Read them ↓</a></li>
+      </ul>
+    </article>
+    <article class="box job s6">
+      <span class="tag">Fintech · B2B</span>
+      <h3>Koshpal</h3>
+      <p class="when">Product Management Intern · Jaipur · Jan to Mar 2026</p>
+      <ul>
+        <li>Shipped the Financial Goals Framework (PRD and UX flows): activation up 22% in pilots.</li>
+        <li>Ran sprints and backlog in Jira: MVP release cycle 35% shorter.</li>
+        <li>Coordinated launch, pilot analytics and GTM: ~7K downloads in 60 days.</li>
+      </ul>
+    </article>
+    <article class="box job s12">
+      <span class="tag">Supply chain · ops</span>
+      <h3>Hyphen SCS</h3>
+      <p class="when">Product Analyst Intern · Delhi · May to Jul 2025</p>
+      <ul>
+        <li>Turned warehouse data into an agentic AI engine that improved operational efficiency by 25%.</li>
+        <li>Benchmarked the ERP portal against competitors and gave feedback on 30+ reported bugs.</li>
+        <li>Made a product podcast with the co-founders.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section id="words">
+  <h2>What my managers say 💬</h2>
+  <p class="sub">From my letters of recommendation at Traya, July 2026.</p>
+  <div class="grid">
+    <figure class="box quote s6 lime">
+      <blockquote>“What stood out most was his ability to quickly understand business problems, ask thoughtful questions, and convert ambiguous requirements into structured product solutions.”</blockquote>
+      <figcaption><b>Navin Kumar</b><br>Product Director, Traya</figcaption>
+    </figure>
+    <figure class="box quote s6 sky">
+      <blockquote>“I believe Manas has the curiosity, work ethic, and product mindset needed to succeed in demanding product management roles. I recommend him without reservation…”</blockquote>
+      <figcaption><b>Gloria Pereira</b><br>Brand Head, Traya</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="builds">
+  <h2>Case studies &amp; builds 🛠️</h2>
+  <p class="sub">Things I did because I wanted to know the answer.</p>
+  <div class="row filters" role="group" aria-label="Filter projects">
+    <button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="proto">Prototypes</button><button aria-pressed="false" data-f="tear">Teardowns</button><button aria-pressed="false" data-f="tech">Deep tech</button>
+  </div>
+  <div class="grid">
+    <article class="box proj s4 orange" data-c="proto">
+      <div class="tags"><span class="tag">Case study</span><span class="tag">Prototype</span></div>
+      <h3>Family Room for Livspace</h3>
+      <p><b>Problem:</b> an interiors quote gets pitched to one person and decided by four.</p>
+      <p><b>Idea:</b> one link where the family reads the quote room by room, asks questions and approves.</p>
+      <p><b>Target:</b> 30-day booking rate from 20% to 25%. Research used representative user profiles, not live interviews.</p>
+      <div class="row"><a class="btn" href="https://manasgarg-stack.github.io/livspace-family-room/" target="_blank" rel="noopener">Try it ↗</a></div>
+    </article>
+    <article class="box proj s4 lime" data-c="proto">
+      <div class="tags"><span class="tag">Case study</span><span class="tag">Prototype</span></div>
+      <h3>Groww Start</h3>
+      <p><b>Problem:</b> first-time investors aged 20 to 26 stall at “what do I buy?” and often never invest again.</p>
+      <p><b>Idea:</b> guided, goal-first investing with a PM console for funnels, experiments and flags.</p>
+      <p><b>North star:</b> second investment within 30 days. A concept with simulated money, not a Groww product.</p>
+      <div class="row"><a class="btn" href="https://manasgarg-stack.github.io/groww-start/" target="_blank" rel="noopener">Try it ↗</a></div>
+    </article>
+    <article class="box proj s4 pink" data-c="proto">
+      <div class="tags"><span class="tag">0→1</span><span class="tag">Marketplace</span></div>
+      <h3>Rasoi 🍲</h3>
+      <p><b>For:</b> Gen Z who want a fresh alternative to food delivery.</p>
+      <p><b>Idea:</b> book a verified home cook by the hour.</p>
+      <p><b>Did:</b> PRD with North Star and risks, time-based pricing, cook-first commissions, customer and cook prototypes, phased GTM.</p>
+      <div class="row"><a class="btn" href="https://rasoi-beta-azure.vercel.app/" target="_blank" rel="noopener">Try it ↗</a></div>
+    </article>
+
+    <article class="box proj s4" data-c="tear">
+      <a class="cover" href="teardowns/slack-teardown.pdf" target="_blank"><img src="assets/slack.jpg" alt="Slack teardown cover" loading="lazy"></a>
+      <h3>Slack's 15-message cap</h3>
+      <p>Slackbot is capped at 15 messages a week on Business+. What if the whole team shared that allowance, at no extra cost?</p>
+      <div class="row"><a class="btn" href="teardowns/slack-teardown.pdf" target="_blank">Read teardown ↗</a></div>
+    </article>
+    <article class="box proj s4" data-c="tear">
+      <a class="cover" href="teardowns/uber-teardown.pdf" target="_blank"><img src="assets/uber.jpg" alt="Uber teardown cover" loading="lazy"></a>
+      <h3>Uber's Women Preferences</h3>
+      <p>If a rider asks for a woman driver, can Uber find one?</p>
+      <div class="row"><a class="btn" href="teardowns/uber-teardown.pdf" target="_blank">Read teardown ↗</a></div>
+    </article>
+    <article class="box proj s4" data-c="tear">
+      <a class="cover" href="teardowns/spotify-teardown.pdf" target="_blank"><img src="assets/spotify.jpg" alt="Spotify teardown cover" loading="lazy"></a>
+      <h3>Spotify's AI labels</h3>
+      <p>The labels tell you who the artist is. Should listeners also get a switch?</p>
+      <div class="row"><a class="btn" href="teardowns/spotify-teardown.pdf" target="_blank">Read teardown ↗</a></div>
+    </article>
+    <article class="box proj s6" data-c="tear">
+      <a class="cover" href="teardowns/rapido-teardown.pdf" target="_blank"><img src="assets/rapido.jpg" alt="Rapido teardown cover" loading="lazy"></a>
+      <h3>Rapido's Ownly</h3>
+      <p>Zero commission plus bike captains who are idle between rides. Does the ₹30 flat fee survive scale?</p>
+      <div class="row"><a class="btn" href="teardowns/rapido-teardown.pdf" target="_blank">Read teardown ↗</a></div>
+    </article>
+    <article class="box proj s6" data-c="tear">
+      <a class="cover" href="teardowns/airbnb-teardown.pdf" target="_blank"><img src="assets/airbnb.jpg" alt="Airbnb teardown cover" loading="lazy"></a>
+      <h3>Airbnb unbundles the hotel</h3>
+      <p>Services and Experiences turn every empty evening in an itinerary into something to sell.</p>
+      <div class="row"><a class="btn" href="teardowns/airbnb-teardown.pdf" target="_blank">Read teardown ↗</a></div>
+    </article>
+
+    <article class="box proj s6 sky" data-c="tech">
+      <div class="tags"><span class="tag">Thesis</span><span class="tag">Computer vision</span></div>
+      <h3>Can you actually walk here? 🚶</h3>
+      <p>I trained a segmentation model on 10,003 Indian street images and scored 120 street segments across Delhi, Bengaluru and Hyderabad for walkability.</p>
+      <p>Five-class mIoU rose from 47.0% to 56.8%, with 0.81 F1 on footpaths against a human audit.</p>
+      <div class="tags"><span class="tag">PyTorch</span><span class="tag">SegFormer</span><span class="tag">OpenCV</span><span class="tag">GeoPandas</span></div>
+    </article>
+    <article class="box proj s6 ink" data-c="tech">
+      <div class="tags"><span class="tag">Systems</span><span class="tag">Blockchain</span></div>
+      <h3>V-Lake 🔐</h3>
+      <p>Federated data lakes with on-chain governance: Merkle proofs for provenance, weighted quorum for actions, envelope encryption for access, and a compliance trail for HIPAA and GDPR.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Solidity</span><span class="tag">DuckDB</span><span class="tag">Hyperledger Besu</span></div>
+    </article>
+  </div>
+</section>
+
+<section id="how">
+  <h2>How I think 🧠</h2>
+  <p class="sub">The loop I run on most problems.</p>
+  <div class="grid">
+    <div class="box step s3"><b>01</b><h3>Find the leak</h3><p>Funnels and cohorts in SQL, Metabase or PostHog.</p></div>
+    <div class="box step s3 lime"><b>02</b><h3>Ask humans</h3><p>Feedback sessions, to learn why the number looks like that.</p></div>
+    <div class="box step s3 pink"><b>03</b><h3>Ship small</h3><p>Prototype, PRD, A/B test. Keep what moves the metric.</p></div>
+    <div class="box step s3 sky"><b>04</b><h3>Watch it</h3><p>Guardrails and alerts, so a win doesn't quietly break something else.</p></div>
+  </div>
+</section>
+
+<section id="me">
+  <h2>The rest of me ✌️</h2>
+  <div class="grid">
+    <div class="box s7">
+      <h3>Toolbox</h3><br>
+      <div class="cloud"><span>Roadmapping</span><span>PRDs</span><span>GTM</span><span>A/B testing</span><span>User research</span><span>KPI analysis</span><span>SQL</span><span>Python</span><span>C/C++</span><span>R</span><span>Power BI</span><span>Tableau</span><span>Metabase</span><span>PostHog</span><span>Figma</span><span>Jira</span><span>n8n</span><span>Retool</span><span>Cursor</span><span>Lovable</span><span>Claude</span></div>
+    </div>
+    <div class="box s5 lilac">
+      <h3>School</h3>
+      <ul class="edu">
+        <li><b>BITS Pilani, Hyderabad</b><br>B.E. Computer Science, 2023 to 2027 · CGPA 8.2</li>
+        <li><b>DPS R.K. Puram</b><br>Class XII, 90.6% · 2023</li>
+        <li><b>DPS Sector 45, Gurgaon</b><br>Class X, 96% · 2021</li>
+      </ul>
+    </div>
+    <div class="box s12 orange">
+      <h3>Certificates &amp; flexes</h3><br>
+      <div class="tags"><span class="tag">Microsoft AI Product Manager</span><span class="tag">Google Project Management Foundations</span><span class="tag">IBM Data Analytics</span><span class="tag">Meta GenAI in Data Analytics</span><span class="tag">DeepLearning.AI Supervised ML</span><span class="tag">IELTS 7+</span></div>
+    </div>
+  </div>
+</section>
+
+<footer id="hi">
+  <div class="box ink">
+    <h2>Got a leaky funnel?<br>Let's talk.</h2>
+    <p class="sub">I'm looking for an APM role where I own a problem from insight to impact: payments, fintech, consumer or marketplaces.</p>
+    <div class="row" id="contact"><a class="btn lime" href="https://www.linkedin.com/in/manas-garg04/" target="_blank" rel="noopener">Message me on LinkedIn ↗</a><a class="btn mail" href="mailto:f20230034@hyderabad.bits-pilani.ac.in">f20230034@hyderabad.bits-pilani.ac.in</a></div>
+  </div>
+</footer>
+</main>
+
+<script>
+const t = document.getElementById("tick"); t.innerHTML += t.innerHTML;
+const buttons = document.querySelectorAll(".filters button");
+buttons.forEach(b => b.onclick = () => {
+  buttons.forEach(x => x.setAttribute("aria-pressed", x === b));
+  document.querySelectorAll("[data-c]").forEach(p => p.hidden = b.dataset.f !== "all" && p.dataset.c !== b.dataset.f);
+});
+</script>
+</body>
+</html>
